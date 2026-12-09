@@ -1,6 +1,6 @@
 cask "compagnion" do
-  version "0.1.0,517"
-  sha256 "448c907c06dd2f05fdb9a528838c637faf1154ff773a247337da7c09f9b92c62"
+  version "0.1.0,521"
+  sha256 "b7c4d5b1d73575bd7a764a083dedce54cbb0be422164c0c5d701ff0b0fcdea85"
 
   url "https://github.com/innovative365nl/compagnion/releases/download/v#{version.csv.first}-#{version.csv.second}/Compagnion-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Compagnion"
